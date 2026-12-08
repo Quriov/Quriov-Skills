@@ -5,7 +5,7 @@ description: 检查点 —— 压缩对话之前保存岗位现场(七类必留�
 
 # 检查点(team-checkpoint)
 
-<!-- team-checkpoint-skill-rev: 2026-12-08 -->
+<!-- team-checkpoint-skill-rev: 2026-12-08a -->
 
 确认当前岗位目录、会话标题和版本。现读与任务有关的清单、信箱、文件或系统只读输出。对照最近的对话补齐原话、最新变更和证据。已经长期有效且落在岗位规则或记忆的内容给出准确条目，仍约束本轮的内容在正文写明。
 
@@ -50,3 +50,5 @@ description: 检查点 —— 压缩对话之前保存岗位现场(七类必留�
 - 本技能与同仓的 `team-handoff`(交接)是一对：检查点管「同一会话压缩前后不丢东西」，交接管「换会话或换人时接得上」。交接以最近一份检查点为前半，再补检查点之后的变化。
 - 两者都按「岗位目录」工作：每个岗位一个固定文件夹，内有 `AGENTS.md`、`记忆.md`、`信箱/`，上一级放统一的 `清单.md`。检查点与交接文件都写在岗位目录的 `交接/` 下。不依赖 git，任何能读写本地文件的 agent(Codex、Claude Code 等)都能用。
 - 同仓的 `handoff` 是 Claude Code + git 项目用的重型收尾协议(live-verify、记忆整理、自检)。在 git 项目里用 Claude Code 收尾长会话选它；按岗位目录协作的团队用本技能和 `team-handoff`。
+
+安装与更新：`npx skills add Quriov/Quriov-Skills -g -a codex -s team-checkpoint -s team-handoff -y` 装，`npx skills update -g -y` 更新(换成你用的 agent，`-a '*'` 装到全部)。
