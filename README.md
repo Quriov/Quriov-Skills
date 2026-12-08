@@ -16,6 +16,12 @@ npx skills add Quriov/Quriov-Skills -g --all
 npx skills add Quriov/Quriov-Skills -g -a '*' -s handoff -s deep-intent-analysis
 ```
 
+只装检查点 + 交接(岗位团队用):
+
+```bash
+npx skills add Quriov/Quriov-Skills -g -a '*' -s team-checkpoint -s team-handoff
+```
+
 先看有哪些、不装:
 
 ```bash
@@ -46,6 +52,8 @@ grep -o '<!-- handoff-skill-rev: [^ ]* -->' ~/.agents/skills/handoff/SKILL.md   
 | Skill | 干什么 |
 |---|---|
 | `handoff` | 收尾长 session:产出结构化交接文档 + 下个 session 的接班 prompt。含 live-verify(不信 memory 自报)、逐字用户信号提取、memory hygiene、self-lint 防虚报完成 |
+| `team-checkpoint` | 检查点:压缩对话前把岗位现场按七类必留写成文件并贴进对话,压后逐项对拍。与 `team-handoff` 配对,适合按岗位目录协作的 AI 团队(Codex / Claude Code 通用,不依赖 git) |
+| `team-handoff` | 交接:换会话或换人时以检查点为前半写交接文件和接班开场白。`handoff` 的轻量、岗位目录版 |
 | `deep-intent-analysis` | 动手前做三层意图分析(表面→直接→深层)+ 举一反三,拿到范围确认再写代码 |
 
 ## 迁移说明
