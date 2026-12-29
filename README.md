@@ -1,3 +1,5 @@
+> **本仓已停止更新，只留作参考。** 最新内容已并入团队私有仓 [Quriov-Skills-Internal](https://github.com/Quriov/Quriov-Skills-Internal)，团队成员请到那里看。
+
 # Quriov Skills
 
 Quriov 团队的 **AI agent skill 单一来源(SoT)**。
